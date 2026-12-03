@@ -5,6 +5,8 @@
 > service announcements from Nostr relays, letting developers discover and pay for
 > APIs with L402, x402, or Cashu, no registration required.
 
+Needs: A browser and any static file host. Connects to Nostr relays over WebSocket and fetches an external directory. No money, no account, no key.
+
 402.pub serves two audiences: **API operators** who want to monetise endpoints with
 Lightning payments, and **agent builders** who want AI agents that autonomously
 discover and pay for APIs. The site itself is a static HTML/CSS/JS page with no

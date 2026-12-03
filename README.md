@@ -6,6 +6,8 @@
 
 **The open marketplace for paid APIs.** Discover services on Nostr, pay with L402, x402, or Cashu — no registry, no API keys, no gatekeepers.
 
+**Needs:** A browser and any static file host. Connects to Nostr relays over WebSocket and fetches an external directory. No money, no account, no key.
+
 [402.pub](https://402.pub/) is a live directory that streams [kind 31402](https://github.com/forgesworn/402-announce) service announcements from Nostr relays in real time. It also indexes external directories like [l402.directory](https://l402.directory/) so you get a single view of the entire L402 ecosystem.
 
 ![402.pub social preview](social-preview.png)
